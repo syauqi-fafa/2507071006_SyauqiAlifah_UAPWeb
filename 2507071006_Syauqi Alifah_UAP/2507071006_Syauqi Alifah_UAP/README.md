@@ -11,7 +11,7 @@ Sistem Manajemen Event & Pendaftaran Peserta berbasis PHP Native dan MySQL.
 1. Letakkan folder proyek `2507071006_SyauqiAlifah_UTPWeb` di `C:\laragon\www\` (Laragon) atau `C:\xampp\htdocs\` (XAMPP).
 2. Jalankan layanan **Apache** dan **MySQL**.
 3. Buat database `db_uap_simevent` lalu import file `database.sql` melalui phpMyAdmin.
-4. Buka `http://localhost/2507071006_SyauqiAlifah_UTPWeb/auth.php`, lakukan registrasi akun panitia, lalu login.
+4. Buka `http://localhost/2507071006_SyauqiAlifah_UAPWeb/auth.php`, lakukan registrasi akun panitia, lalu login.
 
 ## Struktur File
 - `koneksi.php`, `auth.php`, `dashboard.php`, `index.php`, `tambah.php`, `edit.php`, `hapus.php`, `logout.php`
